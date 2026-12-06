@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иван Петров — веб-разработчик</title>
+  <meta name="description" content="Портфолио веб-разработчика: проекты, навыки, опыт и контакты.">
+  <meta property="og:title" content="Иван Петров — веб-разработчик">
+  <meta property="og:description" content="Портфолио: проекты, навыки, опыт и контакты.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Применяем сохранённую тему до отрисовки, чтобы не было «мигания»
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="На главную">ИП<span>.</span></a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">Обо мне</a></li>
+          <li><a href="#skills" class="nav__link">Навыки</a></li>
+          <li><a href="#projects" class="nav__link">Проекты</a></li>
+          <li><a href="#experience" class="nav__link">Опыт</a></li>
+          <li><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Сменить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></g></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__status"><span class="dot"></span> Открыт к новым проектам</p>
+          <h1 class="hero__title">
+            Привет, я Иван —<br>
+            <span class="accent" id="typed" aria-live="polite">frontend-разработчик</span>
+          </h1>
+          <p class="hero__lead">
+            Делаю быстрые, понятные и красивые сайты и веб-приложения.
+            Превращаю идеи в продукт, которым приятно пользоваться.
+          </p>
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">Смотреть проекты</a>
+            <a href="#contact" class="btn btn--ghost">Связаться</a>
+          </div>
+          <ul class="socials">
+            <li><a href="https://github.com/a06510767-jpg" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M22 3.2 2.6 10.7c-1.3.5-1.3 1.3-.2 1.6l5 1.6 1.9 5.8c.2.6.4.9.9.9.4 0 .6-.2.9-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l3.3-15.5c.3-1.4-.5-2-1.6-1.6zM8.9 13.6l9.6-6c.5-.3.9-.1.5.2l-8 7.2-.3 3.4-1.8-4.8z"/></svg>
+            </a></li>
+            <li><a href="mailto:hello@example.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM4.6 7l7.4 4.5L19.4 7H4.6z"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="avatar">
+            <img src="assets/avatar.svg" alt="" width="320" height="320">
+          </div>
+          <div class="float-card float-card--1"><strong>5+</strong> лет опыта</div>
+          <div class="float-card float-card--2"><strong>40+</strong> проектов</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="num">01</span> Обо мне</h2>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              Я веб-разработчик из Москвы. Начинал с вёрстки лендингов, а сегодня
+              создаю сложные интерфейсы, интернет-магазины и SPA-приложения.
+            </p>
+            <p>
+              Мне важно не просто «чтобы работало», а чтобы сайт был быстрым,
+              доступным для всех пользователей и удобным на любом устройстве.
+              Люблю чистый код, продуманный дизайн и понятную коммуникацию с заказчиком.
+            </p>
+            <p>
+              В свободное время изучаю новые технологии, участвую в open-source
+              и катаюсь на велосипеде.
+            </p>
+            <a href="#contact" class="btn btn--ghost">Обсудить проект</a>
+          </div>
+          <ul class="stats reveal">
+            <li class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__label">лет в разработке</span></li>
+            <li class="stat"><span class="stat__num" data-count="42">0</span><span class="stat__label">завершённых проекта</span></li>
+            <li class="stat"><span class="stat__num" data-count="30">0</span><span class="stat__label">довольных клиентов</span></li>
+            <li class="stat"><span class="stat__num" data-count="98">0</span><span class="stat__label">баллов Lighthouse</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="num">02</span> Навыки</h2>
+        <div class="skills">
+          <div class="skill-group reveal">
+            <h3>Frontend</h3>
+            <ul class="skill-list">
+              <li><span>HTML / CSS</span><div class="bar"><i style="--w:95%"></i></div></li>
+              <li><span>JavaScript / TypeScript</span><div class="bar"><i style="--w:90%"></i></div></li>
+              <li><span>React / Next.js</span><div class="bar"><i style="--w:85%"></i></div></li>
+              <li><span>Vue</span><div class="bar"><i style="--w:70%"></i></div></li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Backend</h3>
+            <ul class="skill-list">
+              <li><span>Node.js / Express</span><div class="bar"><i style="--w:80%"></i></div></li>
+              <li><span>PostgreSQL</span><div class="bar"><i style="--w:70%"></i></div></li>
+              <li><span>REST / GraphQL</span><div class="bar"><i style="--w:75%"></i></div></li>
+              <li><span>Python</span><div class="bar"><i style="--w:60%"></i></div></li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Инструменты</h3>
+            <ul class="tags">
+              <li>Git</li><li>Figma</li><li>Docker</li><li>Vite</li><li>Webpack</li>
+              <li>Jest</li><li>Playwright</li><li>CI/CD</li><li>Linux</li><li>SEO</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="num">03</span> Проекты</h2>
+
+        <div class="filters reveal" role="group" aria-label="Фильтр проектов">
+          <button class="filter is-active" data-filter="all" type="button">Все</button>
+          <button class="filter" data-filter="web" type="button">Сайты</button>
+          <button class="filter" data-filter="app" type="button">Приложения</button>
+          <button class="filter" data-filter="design" type="button">Дизайн</button>
+        </div>
+
+        <div class="projects" id="projectsGrid">
+          <article class="project reveal" data-category="web">
+            <div class="project__img" style="--c1:#ff7a59;--c2:#ffb347"><span>🛒</span></div>
+            <div class="project__body">
+              <h3>Интернет-магазин «Ремесло»</h3>
+              <p>Магазин handmade-товаров с корзиной, фильтрами и онлайн-оплатой.</p>
+              <ul class="project__tags"><li>Next.js</li><li>Stripe</li><li>PostgreSQL</li></ul>
+              <div class="project__links"><a href="#" aria-label="Демо: Ремесло">Демо →</a><a href="#" aria-label="Код: Ремесло">Код</a></div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="app">
+            <div class="project__img" style="--c1:#5b8cff;--c2:#8f6bff"><span>📊</span></div>
+            <div class="project__body">
+              <h3>Финансовый трекер</h3>
+              <p>Учёт расходов с графиками, категориями и экспортом в Excel.</p>
+              <ul class="project__tags"><li>React</li><li>Chart.js</li><li>Firebase</li></ul>
+              <div class="project__links"><a href="#" aria-label="Демо: трекер">Демо →</a><a href="#" aria-label="Код: трекер">Код</a></div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="design">
+            <div class="project__img" style="--c1:#2ed3a3;--c2:#16a0c4"><span>🎨</span></div>
+            <div class="project__body">
+              <h3>Редизайн студии йоги</h3>
+              <p>Новый фирменный стиль, UI-кит и адаптивные макеты в Figma.</p>
+              <ul class="project__tags"><li>Figma</li><li>UI/UX</li></ul>
+              <div class="project__links"><a href="#" aria-label="Макеты: студия йоги">Макеты →</a></div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="web">
+            <div class="project__img" style="--c1:#f7c948;--c2:#ff7a59"><span>🍕</span></div>
+            <div class="project__body">
+              <h3>Сайт пиццерии</h3>
+              <p>Меню, конструктор пиццы и онлайн-заказ с отслеживанием доставки.</p>
+              <ul class="project__tags"><li>Vue</li><li>Node.js</li></ul>
+              <div class="project__links"><a href="#" aria-label="Демо: пиццерия">Демо →</a><a href="#" aria-label="Код: пиццерия">Код</a></div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="app">
+            <div class="project__img" style="--c1:#c471ed;--c2:#f64f59"><span>✅</span></div>
+            <div class="project__body">
+              <h3>Таск-менеджер для команд</h3>
+              <p>Канбан-доски, drag-and-drop, комментарии и уведомления в реальном времени.</p>
+              <ul class="project__tags"><li>TypeScript</li><li>WebSocket</li></ul>
+              <div class="project__links"><a href="#" aria-label="Демо: таск-менеджер">Демо →</a><a href="#" aria-label="Код: таск-менеджер">Код</a></div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-category="design">
+            <div class="project__img" style="--c1:#43cea2;--c2:#185a9d"><span>📱</span></div>
+            <div class="project__body">
+              <h3>Мобильное приложение для фитнеса</h3>
+              <p>Прототип приложения тренировок: 30 экранов и интерактивный прототип.</p>
+              <ul class="project__tags"><li>Figma</li><li>Прототип</li></ul>
+              <div class="project__links"><a href="#" aria-label="Макеты: фитнес">Макеты →</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="num">04</span> Опыт</h2>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2023 — сейчас</span>
+            <h3>Senior Frontend-разработчик · Tech Studio</h3>
+            <p>Руковожу фронтенд-командой из 4 человек, разрабатываю дизайн-систему и внедряю тестирование.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2021 — 2023</span>
+            <h3>Frontend-разработчик · Digital Agency</h3>
+            <p>Создавал сайты и SPA для клиентов из e-commerce и финтеха, ускорил загрузку ключевых страниц в 2 раза.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2019 — 2021</span>
+            <h3>Фрилансер</h3>
+            <p>Вёрстка лендингов и сайтов-визиток, работа с WordPress и Tilda, более 20 заказов.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <h2 class="section__title"><span class="num">05</span> Контакты</h2>
+          <p>Есть идея или проект? Напишите мне — отвечаю в течение дня.</p>
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><span>Telegram</span><a href="https://t.me/" target="_blank" rel="noopener">@username</a></li>
+            <li><span>Город</span>Москва, удалённо</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Как вас зовут?">
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@mail.ru">
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__row">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Расскажите о задаче"></textarea>
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <button class="btn btn--primary btn--full" type="submit">Отправить</button>
+          <p class="form__success" id="formSuccess" role="status" hidden>Спасибо! Открылось окно почты — осталось нажать «Отправить».</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Иван Петров. Сделано с ❤️</p>
+      <a href="#top" class="to-top" aria-label="Наверх">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
