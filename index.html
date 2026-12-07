@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Имя Фамилия — резюме</title>
+  <meta name="description" content="Имя Фамилия, начинающий frontend-разработчик. Ищу стажировку.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-row">
+    <a href="#" class="logo">Имя Фамилия</a>
+    <nav class="menu">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#education">Учёба</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button" >Тема</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="intro">
+    <p class="intro-small">Ищу стажировку на 3 месяца</p>
+    <h1>Имя Фамилия</h1>
+    <p class="intro-role">Начинающий frontend-разработчик</p>
+    <p class="intro-text">
+      Учусь на 3 курсе по направлению «Программная инженерия».
+      Делаю сайты на HTML, CSS и JavaScript, сейчас изучаю React.
+      Хочу поработать в команде над настоящим продуктом и научиться
+      тому, чему не учат в университете.
+    </p>
+    <div class="intro-links">
+      <a class="btn" href="#contacts">Связаться</a>
+      <a class="btn btn-light" href="https://github.com/a06510767-jpg" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Обо мне</h2>
+    <p>
+      Программированием занимаюсь около двух лет. Начинал с простых страниц,
+      потом стал делать небольшие проекты для себя и друзей. Мне нравится,
+      когда интерфейс получается понятным и удобным, поэтому много внимания
+      уделяю вёрстке и адаптивности.
+    </p>
+    <p>
+      На стажировке хочу разобраться, как устроена работа в команде: код-ревью,
+      задачи в трекере, git-flow. Быстро учусь, не боюсь задавать вопросы
+      и готов уделять стажировке полный день.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Навыки</h2>
+    <div class="skills">
+      <div>
+        <h3>Знаю и использую</h3>
+        <ul class="tags">
+          <li>HTML</li>
+          <li>CSS / Flexbox / Grid</li>
+          <li>JavaScript</li>
+          <li>Адаптивная вёрстка</li>
+          <li>Git и GitHub</li>
+          <li>Figma (на уровне вёрстки)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Сейчас изучаю</h3>
+        <ul class="tags">
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>REST API</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Языки</h3>
+        <ul class="tags">
+          <li>Русский — родной</li>
+          <li>Английский — B1</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Проекты</h2>
+    <div class="projects">
+      <article class="project">
+        <h3>Этот сайт</h3>
+        <p>Сайт-резюме на чистом HTML, CSS и JS. Есть тёмная тема и адаптив под телефон. Опубликован через GitHub Pages.</p>
+        <p class="stack">HTML · CSS · JavaScript</p>
+        <a href="https://github.com/a06510767-jpg/-" target="_blank" rel="noopener">Код на GitHub</a>
+      </article>
+      <article class="project">
+        <h3>Список задач</h3>
+        <p>Приложение для заметок и задач: добавление, удаление, отметка о выполнении. Данные сохраняются в localStorage.</p>
+        <p class="stack">JavaScript · localStorage</p>
+        <a href="#">Ссылка на проект</a>
+      </article>
+      <article class="project">
+        <h3>Погода</h3>
+        <p>Показывает погоду по названию города. Данные берутся из открытого API, есть обработка ошибок.</p>
+        <p class="stack">JavaScript · fetch · API</p>
+        <a href="#">Ссылка на проект</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Образование</h2>
+    <div class="edu">
+      <div class="edu-item">
+        <span class="edu-date">2023 — 2027</span>
+        <div>
+          <h3>Название университета</h3>
+          <p>Бакалавриат, «Программная инженерия»</p>
+        </div>
+      </div>
+      <div class="edu-item">
+        <span class="edu-date">2024</span>
+        <div>
+          <h3>Онлайн-курс по JavaScript</h3>
+          <p>Основы языка, работа с DOM, асинхронность</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p>Буду рад приглашению на собеседование или тестовому заданию.</p>
+    <ul class="contacts">
+      <li><span>Email</span> <a href="mailto:example@mail.ru">example@mail.ru</a></li>
+      <li><span>Telegram</span> <a href="https://t.me/username" target="_blank" rel="noopener">@username</a></li>
+      <li><span>GitHub</span> <a href="https://github.com/a06510767-jpg" target="_blank" rel="noopener">github.com/a06510767-jpg</a></li>
+      <li><span>Город</span> Москва</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">Имя Фамилия, <span id="year">2026</span></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
