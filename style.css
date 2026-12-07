@@ -1,0 +1,291 @@
+:root {
+  --bg: #ffffff;
+  --bg2: #f4f5f7;
+  --text: #1d1f23;
+  --gray: #60656f;
+  --line: #e3e5e9;
+  --main: #2f6fed;
+}
+
+body.dark {
+  --bg: #16181c;
+  --bg2: #1f2227;
+  --text: #e8e9eb;
+  --gray: #9aa0aa;
+  --line: #2e3238;
+  --main: #5b8ff5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a {
+  color: var(--main);
+}
+
+ul {
+  list-style: none;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* шапка */
+.header {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  z-index: 10;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 60px;
+}
+
+.logo {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--gray);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: var(--text);
+}
+
+.theme-btn {
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg2);
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* первый экран */
+.intro {
+  padding: 80px 0 60px;
+}
+
+.intro-small {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: 16px;
+  border-radius: 20px;
+  background: var(--bg2);
+  color: var(--gray);
+  font-size: 14px;
+}
+
+h1 {
+  font-size: 46px;
+  line-height: 1.15;
+}
+
+.intro-role {
+  font-size: 22px;
+  color: var(--main);
+  margin: 6px 0 20px;
+}
+
+.intro-text {
+  max-width: 620px;
+  color: var(--gray);
+}
+
+.intro-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 8px;
+  background: var(--main);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-light {
+  background: var(--bg2);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+/* секции */
+section {
+  padding: 50px 0;
+  border-top: 1px solid var(--line);
+}
+
+.intro {
+  border-top: none;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+section > p {
+  margin-bottom: 12px;
+  color: var(--gray);
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags li {
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 15px;
+  background: var(--bg2);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg2);
+}
+
+.project p {
+  color: var(--gray);
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.project .stack {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.project a {
+  margin-top: auto;
+  font-size: 15px;
+}
+
+.edu-item {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.edu-date {
+  min-width: 110px;
+  color: var(--gray);
+}
+
+.edu-item p {
+  color: var(--gray);
+}
+
+.contacts li {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contacts span {
+  min-width: 90px;
+  color: var(--gray);
+}
+
+.footer {
+  padding: 30px 0;
+  border-top: 1px solid var(--line);
+  color: var(--gray);
+  font-size: 14px;
+}
+
+/* телефоны */
+@media (max-width: 760px) {
+  .menu {
+    display: none;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .intro {
+    padding: 50px 0 40px;
+  }
+
+  .skills,
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .edu-item {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
